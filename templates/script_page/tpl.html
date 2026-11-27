@@ -1,0 +1,57 @@
+<title>ハリネル台本 眠れない v1</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=IBM+Plex+Sans:wght@400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#f5f4f1;--paper:#fff;--fg:#1c1f1e;--muted:#5f6763;--line:#dfdcd5;--ref:#eff2f5;--ours:#fbf0e7;--accent:#c95a17;--cite:#7a5a1f;--cite-bg:#f6eedd;
+--jp:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;--en:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#131312;--paper:#1b1a19;--fg:#e8e6e2;--muted:#a09b94;--line:#2f2d2a;--ref:#1e242a;--ours:#2a1f16;--accent:#f08a48;--cite:#e0bf7d;--cite-bg:#2d2618;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#131312;--paper:#1b1a19;--fg:#e8e6e2;--muted:#a09b94;--line:#2f2d2a;--ref:#1e242a;--ours:#2a1f16;--accent:#f08a48;--cite:#e0bf7d;--cite-bg:#2d2618;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--jp);font-size:15px;line-height:1.8;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 72px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:26px}
+h1{font-size:25px;line-height:1.4;margin:0 0 8px;font-weight:900;text-wrap:balance}
+.meta-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 24px;font-size:13.5px;color:var(--muted)} .meta-top b{color:var(--fg);font-weight:500}
+.player{background:var(--ours);border:1px solid var(--line);border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:6px}.player b{font-size:15px}.player audio{width:100%}.player span{font-size:12.5px;color:var(--muted)}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 18px;font-size:14px} .box h2{font-size:16px;margin:0 0 8px} .box ol,.box ul{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:3px}
+.hooks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.hk{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+.band{background:#000;color:#fff;font-weight:900;text-align:center;padding:12px 8px;font-size:17px;line-height:1.45;min-height:72px;display:flex;align-items:center;justify-content:center}
+.band .r{color:#f40204}.band .p{background:#f40204;color:#000;border-radius:5px;padding:0 4px}
+.hb{padding:10px 14px} .hb .tag{font-family:var(--mono);font-size:11.5px;color:var(--accent)}
+.sec{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.no{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.06em} .sec-h h2{font-size:17px;margin:0} .tc{font-family:var(--mono);font-size:12px;color:var(--muted)} .job{flex-basis:100%;font-size:13px;color:var(--muted)}
+.head,.row{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.3fr)} .head{font-size:11.5px;letter-spacing:.06em;color:var(--muted);border-bottom:1px solid var(--line)} .head div{padding:6px 14px}
+.row{border-bottom:1px solid var(--line)} .row:last-child{border-bottom:0}
+.rid{font-family:var(--mono);font-size:12px;color:var(--accent);padding:12px 0 0 14px} .row.new .rid::after{content:"新";display:block;font-size:10px;color:var(--cite)}
+.c{padding:12px 16px;min-width:0;display:flex;flex-direction:column;gap:6px} .c.ref{background:var(--ref)} .c.ours{background:var(--ours)}
+.ja{margin:0;font-size:14.5px} .en{margin:0;font-family:var(--en);font-size:12.5px;line-height:1.55;color:var(--muted)}
+.voice{margin:0;font-size:15.5px;line-height:1.95}
+.cite{font-size:11.5px;color:var(--cite);background:var(--cite-bg);border-radius:4px;padding:1px 6px;margin-left:6px}
+.meta{margin:0;font-size:12.5px;color:var(--muted);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px} .tag{font-family:var(--mono);font-size:11px;color:var(--accent)}
+.bud{font-family:var(--mono);font-size:11.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin:0} .bud .ok{color:#1f7a55} .bud .hi{color:var(--cite)}
+@media (max-width:760px){.head{display:none}.row{grid-template-columns:minmax(0,1fr)}.rid{padding:10px 16px 0}}
+</style>
+<div class="wrap">
+<header><h1>ハリネル｜Honex 型の台本 v4（眠れない）</h1>
+<div class="meta-top">
+<div><b>参考1（構成）</b>　Honex（GetHookd 179819245）6分54秒・専門家が語る型</div>
+<div><b>参考2（フックの形）</b>　かかとの痛み（GetHookd 177093063）「〇〇でも〇〇でもない。実は△△の問題」</div>
+<div><b>字数</b>　声で %%TOT%%字（約%%MIN%%分・1秒6.6字）</div>
+<div><b>芯</b>　眠れないのは「固まった体がほぐれていない」問題 → 放っておくと脳卒中 → 寝たきり → 国も「寝る前の力抜き」を勧める → でも続かない／逆の刺激 → ハリネル</div>
+</div></header>
+<section class="player"><b>この台本を声で聞く</b><audio controls preload="metadata" src="harineru_sleep_vo.mp3"></audio><span>台本の全文（v4 以降の直しを全部入れた版）・5分41秒・VSL の速さ（約6.6字/秒）・男性ナレーター Koji（ElevenLabs v4）を1回で読んだ物</span></section>
+<section class="box"><h2>フックの案（1-1 だけ差し替えて、本文は同じ）</h2><div class="hooks">%%HOOKS%%</div></section>
+<section class="box"><h2>運び（参考と同じ段の順）</h2><ol>
+<li>フック「眠れない本当の理由と、今夜それを止める方法」→ 私ならこうする</li><li>他の手を3つ切る：高い枕・寝酒・睡眠アプリ → 医者の答え（睡眠薬）を「効くけど一生の付き合い」で切る</li>
+<li>体の中を見せる → 怖い鎖：74%が1年以上 → 脳卒中1.55倍 → 2人に1人が歩けない → 要介護5の原因1位 → 家族・毎日の暮らしに広げる</li>
+<li>あなたのせいではない、体の仕組み → 答え：固まった体を、毎晩、時間をかけてほぐす</li>
+<li>国も知っている（厚労省・日本睡眠学会）でも練習が要り、マッサージ店は通い続けられない → ネットの物は逆の刺激（軽くなでる・振動は体を起こす）</li>
+<li>3つの条件 → ハリネルが1つずつ満たす → 経過 → 声と保証 → オファー → 締め（在庫を確かめて）</li></ol></section>
+%%SECS%%
+<section class="box"><h2>言い切っているが、元の研究はこう（技術テスト）</h2><ul>
+<li>脳卒中1.55倍・2人に1人が歩けない・要介護5の原因1位は、別々の研究と国の統計をつないだ鎖。1文ずつは本当（ハリネル_08）</li>
+<li>睡眠薬の25分・骨折2.4倍は前の調べ（ハリネル_01）。チクチクが30秒で山を越えるのは Olsson 2011（ハリネル_10・11）</li>
+<li>トゲのマットそのもので眠りを測った試験は、比べた相手と差が無い。台本は「眠れる」と言わず「寝る前に力を抜く」「休む側に切り替わる」で止めている</li>
+<li>客の声・「前回は6日で売り切れ」は作った値。値段・保証は店の今の条件（3点セット23,800円・30日返金保証）</li>
+<li>薬機法：「治る・効く・眠れる・自律神経を整える」は使っていない。配信前に、店と記事の言い方とそろえる</li></ul></section>
+</div>
